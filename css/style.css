@@ -80,3 +80,8 @@ a,button{transition:transform .25s ease,filter .25s ease}@media (hover:hover){a:
 @media (max-width:1023px){#rodape,.ft-in{height:auto !important}.ft-in{padding-bottom:36px !important}.ft-x{display:none}}
 @media (max-width:900px){.ft-g{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 24px !important}.ft-g nav a{padding:6px 0}}
 @media (max-width:520px){.ft-g>:first-child,.ft-g>:last-child{grid-column:1/-1}}
+.topbar{background:rgba(0,0,0,.88)}
+@keyframes topbar{from{background:rgba(0,0,0,0)}to{background:rgba(0,0,0,.88)}}
+@supports (animation-timeline: scroll()){.topbar{background:transparent;animation:topbar linear both;animation-timeline:scroll(root);animation-range:0px 160px}}
+html{scroll-behavior:smooth}.sec-out{scroll-margin-top:80px}#agendar{scroll-margin-top:112px}#agendar.sec-out{scroll-margin-top:192px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
