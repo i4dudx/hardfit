@@ -37,7 +37,7 @@ a{color:#FF4D5A}a:hover{color:#FF7A84}
 .drift{animation:drift 9s ease-in-out infinite}.drift2{animation:drift 14s ease-in-out infinite}.bob{animation:bob 1.6s ease-in-out infinite}
 .pulse{animation:pulse 2.4s ease-in-out infinite}.ping{animation:ping 2s ease-out infinite}
 .lift{transition:translate .35s ease,border-color .35s ease,box-shadow .35s ease}.lift:hover{translate:0 -8px;border-color:#E0081C !important;box-shadow:0 18px 50px rgba(224,8,28,.25)}
-a,button{transition:transform .25s ease,filter .25s ease}a:hover,button:hover{filter:brightness(1.12)}
+a,button{transition:transform .25s ease,filter .25s ease}@media (hover:hover){a:hover,button:hover{filter:brightness(1.12)}}
 @supports (animation-timeline: view()){.reveal{animation:reveal linear both;animation-timeline:view();animation-range:cover 0px cover 240px}}
 @media (prefers-reduced-motion:reduce){.rise,.kb,.drift,.drift2,.bob,.pulse,.ping,.reveal{animation:none !important}.pcard{animation:none !important;opacity:1 !important}.sec-out{opacity:1;translate:none}.lift:hover{translate:none}}
 @keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
@@ -77,3 +77,6 @@ a,button{transition:transform .25s ease,filter .25s ease}a:hover,button:hover{fi
 @media (prefers-reduced-motion:reduce){.cmp{transition:none}.cmp:hover{translate:none;scale:none}.cmp:hover .chk>li{translate:none}.cmp:hover .chk>li svg{scale:none;rotate:none}}
 @media (prefers-reduced-motion:reduce){.chk>li,.chk>li svg{transition:none}.chk>li:hover{translate:none}.chk>li:hover svg{scale:none;rotate:none}}
 @media (prefers-reduced-motion:reduce){.sec-out .sched>div{opacity:1}.sec-in .sched>div,.slot-r::after{animation:none}.slot{transition:none}.slot:hover{translate:none;scale:none}}
+@media (max-width:1023px){#rodape,.ft-in{height:auto !important}.ft-in{padding-bottom:36px !important}.ft-x{display:none}}
+@media (max-width:900px){.ft-g{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 24px !important}.ft-g nav a{padding:6px 0}}
+@media (max-width:520px){.ft-g>:first-child,.ft-g>:last-child{grid-column:1/-1}}
